@@ -1,0 +1,4 @@
+# Away independent product concept
+Requires Node.js 20.9+ and npm. Run `npm install`, then `npm run dev`, and open http://localhost:3000. Production: `npm run build` then `npm start`.
+Deploy: upload this folder's contents to a GitHub repository, import it into Vercel, select Next.js, and deploy. No environment variables or API keys required. Alternatively use any Next.js-compatible host.
+The demo uses screenshots, not live supplier APIs. Standard exact price is assumed equal to Flexible (4702.09 INR); both were displayed as 4703 in the list. Original prices are displayed whole-rupee values, so calculated savings are illustrative. Extra baggage price and allowance come from the recommendation; other terms are unknown. No booking or payment occurs. Timer and progress are simulated. No personal information is included.
